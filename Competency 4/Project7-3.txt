@@ -1,0 +1,3 @@
+The difference in appearance is quite significant. Not the least of which is the apparent lack of any formatting and what not. The data in Microsoft Edge Browser is a raw dump of text, lacking what I assume was detection of JSON. It's not super clear if there is a difference in the data, but Firefox on the same URI accesses the data pretty cleanly with indenttion and other visual indicators. Edge just has a blob of test. They both seem to be in the form of JSON, however. No XML. 
+
+The raw data seems the same, as it should be. the URI is a distinct and unique identifier for a set of data, so even looking in different browsers shouldn't have any changes in ata.

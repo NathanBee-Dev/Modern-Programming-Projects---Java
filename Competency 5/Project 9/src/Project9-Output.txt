@@ -1,0 +1,119 @@
+Name:    Nathan Bee
+Course:  COSC 4301 Modern Programming
+Project: Eight
+
+For the sake of calculations, the order of operators to evaluate here is:
+1. *     2. %    3. -    4. +
+
+1. Basic
+2. Intermediate
+3. Advanced
+4. Exit
+Enter a number to choose a level:
+1
+Your question is: 6 % 6 = ?
+What is '?'
+0
+Way to go!
+
+Your question is: 3 % 8 = ?
+What is '?'
+3
+Very good!
+
+Your question is: 9 * 1 = ?
+What is '?'
+9
+Very good!
+
+Your question is: 2 + 4 = ?
+What is '?'
+6
+Keep up the good work!
+
+Your question is: 1 + 7 = ?
+What is '?'
+8
+Way to go!
+
+Do you wish to:
+1.go again
+or
+2.Try something else?
+2
+
+1. Basic
+2. Intermediate
+3. Advanced
+4. Exit
+Enter a number to choose a level:
+2
+Your question is: 3 * 7 % 8 = ?
+What is '?'
+5
+Keep up the good work!
+
+Your question is: 2 - 7 * 7 = ?
+What is '?'
+-47
+Keep up the good work!
+
+Your question is: 1 + 4 % 7 = ?
+What is '?'
+5
+Keep up the good work!
+
+Your question is: 9 % 7 - 9 = ?
+What is '?'
+-7
+Way to go!
+
+Your question is: 3 * 8 - 3 = ?
+What is '?'
+21
+Keep up the good work!
+
+Do you wish to:
+1.go again
+or
+2.Try something else?
+2
+
+1. Basic
+2. Intermediate
+3. Advanced
+4. Exit
+Enter a number to choose a level:
+3
+Your question is: 5 * 2 + 3 % 3 = ?
+What is '?'
+10
+Excellent!
+
+Your question is: 6 * 2 + 6 % 8 = ?
+What is '?'
+18
+Very good!
+
+Your question is: 3 * 7 - 3 + 4 = ?
+What is '?'
+22
+Way to go!
+
+Your question is: 4 * 6 - 2 % 9 = ?
+What is '?'
+22
+Excellent!
+
+Your question is: 2 + 4 + 3 * 6 = ?
+What is '?'
+26
+No. Don’t give up!
+What is '?'
+24
+Excellent!
+
+Do you wish to continue? 1. YES 2. NO
+2
+Thank you for playing. Your output has been logged in "Project9-Output.txt"
+

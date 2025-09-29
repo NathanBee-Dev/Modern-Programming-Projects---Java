@@ -1,0 +1,43 @@
+Name:    Nathan Bee
+Course:  COSC 4301 Modern Programming
+Project: Five
+
+Enter integers to Process: 
+
+1 10
+
+The List of Primes between your numbers is: 
+[2, 3, 5, 7]
+The Calculated Mean is    : 4
+The Standard Deviation is : 1.9364916731037085
+
+Enter integers to Process: 
+
+1 100
+
+The List of Primes between your numbers is: 
+[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+The Calculated Mean is    : 42
+The Standard Deviation is : 28.883213117657114
+
+Enter integers to Process: 
+
+1,100
+
+The List of Primes between your numbers is: 
+[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+The Calculated Mean is    : 42
+The Standard Deviation is : 28.883213117657114
+
+Enter integers to Process: 
+
+100,1
+The first integer must be less than the second
+Enter integers to Process: 
+
+0 20
+All the integers must be greater than zero
+Enter integers to Process: 
+
+bye
+Connection Terminated

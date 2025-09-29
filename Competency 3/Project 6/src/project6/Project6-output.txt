@@ -1,0 +1,41 @@
+Name:    Nathan Bee
+Course:  COSC 4301 Modern Programming
+Project: Sic
+
+Enter integers to Process: 
+
+1 1
+The first integer must be less than the second.
+
+Enter integers to Process: 
+
+0,2
+All the integers must be greater than zero.
+
+Enter integers to Process: 
+
+0 3 2
+Invalid Input. 2 Integers not given.
+
+Enter integers to Process: 
+
+1,10
+
+The List of Primes between your numbers is: 
+[2, 3, 5, 7]
+The Calculated Mean (rounded to 4 places) is      : 4.25
+The Standard Deviation (rounded to 4 places) is   : 1.9203
+
+Enter integers to Process: 
+
+2 50
+
+The List of Primes between your numbers is: 
+[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
+The Calculated Mean (rounded to 4 places) is      : 23.0
+The Standard Deviation (rounded to 4 places) is   : 14.8659
+
+Enter integers to Process: 
+
+bye
+Connection Terminated

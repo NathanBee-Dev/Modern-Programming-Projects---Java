@@ -1,0 +1,86 @@
+Item Number:      7000
+Description:      Jacket
+Price:            85.95
+UnitsInInventory: 1
+Item Number:      1000
+Description:      Pants
+Price:            19.99
+UnitsInInventory: 10
+Item Number:      3000
+Description:      Shirt
+Price:            12.5
+UnitsInInventory: 12
+Item Number:      9000
+Description:      Swimsuit
+Price:            44.5
+UnitsInInventory: 6
+Item Number:      9000
+Description:      Swimsuit
+Price:            44.5
+UnitsInInventory: 6Subtotal: 207.44
+Taxes: 17.113800201416016
+Total: 207.4417.113800201416016
+
+Item Number:      7000
+Description:      Jacket
+Price:            85.95
+UnitsInInventory: 1
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Item Number:      6000
+Description:      Sweater
+Price:            49.99
+UnitsInInventory: 5
+Item Number:      6000
+Description:      Sweater
+Price:            49.99
+UnitsInInventory: 5Subtotal: 191.87001
+Taxes: 15.829275856018068
+Total: 191.8700115.829275856018068
+2021-10-02T02:27:02.117589400You have been helped by Chris today.
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Subtotal: 5.94
+Taxes: 0.4900500047206879
+Total: 5.940.4900500047206879
+
+2022-02-24T20:00:56.315508300
+You have been helped by Luis today.
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Item Number:      5000
+Description:      Socks
+Price:            1.98
+UnitsInInventory: 50
+Subtotal: 5.94
+Taxes: 0.4900500047206879
+Total: 5.940.4900500047206879
+
+2022-02-24T20:01:16.090425900
+You have been helped by Luis today.

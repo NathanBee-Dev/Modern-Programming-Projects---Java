@@ -1,0 +1,57 @@
+Name:    Nathan Bee
+Course:  COSC 4301 Modern Programming
+Project: Four
+
+Enter integers to Process: 
+
+4 3 1
+The first integer must be less than the second
+Enter integers to Process: 
+
+0 3 1
+All the integers must be greater than zero
+Enter integers to Process: 
+
+3 4 0
+The third integer must be 1 or 2
+Enter integers to Process: 
+
+1 2 1
+Error! Based on selection (odd/even) No valid integers between 1 and 2 Exist
+
+Enter integers to Process: 
+
+1 10 1
+
+The Calculated Sum is     : 24
+The Calculated Mean is    : 6
+The Standard Deviation is : 2.23606797749979
+
+Enter integers to Process: 
+
+1 100 2
+
+The Calculated Sum is     : 2450
+The Calculated Mean is    : 50
+The Standard Deviation is : 28.284271247461902
+
+Enter integers to Process: 
+
+2 100 1
+
+The Calculated Sum is     : 2499
+The Calculated Mean is    : 51
+The Standard Deviation is : 28.284271247461902
+
+Enter integers to Process: 
+
+2 100 2
+
+The Calculated Sum is     : 2448
+The Calculated Mean is    : 51
+The Standard Deviation is : 27.70679820308847
+
+Enter integers to Process: 
+
+bye
+Connection Terminated

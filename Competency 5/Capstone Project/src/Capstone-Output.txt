@@ -1,0 +1,4 @@
+Oracle Database would not work on my computer, and would not 
+uninstall so that I could install a different version. I wrote
+as best I could, but I cannot say if it's fully working. I
+only hope it is.

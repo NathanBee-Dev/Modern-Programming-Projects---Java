@@ -1,0 +1,42 @@
+Name:    Nathan Bee
+Course:  COSC 4301 Modern Programming
+Project: Orientation Demo One
+
+Your system has 12 processors
+
+pool-1-thread-1 wrote message "Java threads are fun to write" at loop counter 1 
+pool-1-thread-3 wrote message "Modern Programming is going to be fun!" at loop counter 1 
+pool-1-thread-11 wrote message "Enjoying the Course Orientation so far!" at loop counter 1 
+pool-1-thread-10 wrote message "Enjoying the Course Orientation so far!" at loop counter 1 
+pool-1-thread-12 wrote message "Modern Programming is going to be fun!" at loop counter 1 
+pool-1-thread-9 wrote message "Modern Programming is going to be fun!" at loop counter 1 
+pool-1-thread-8 wrote message "Java threads are fun to write" at loop counter 1 
+pool-1-thread-7 wrote message "Didn't get enough of Operating Systems!" at loop counter 1 
+pool-1-thread-6 wrote message "Modern Programming is going to be fun!" at loop counter 1 
+pool-1-thread-5 wrote message "Enjoying the Course Orientation so far!" at loop counter 1 
+pool-1-thread-4 wrote message "Java threads are fun to write" at loop counter 1 
+pool-1-thread-2 wrote message "Enjoying the Course Orientation so far!" at loop counter 1 
+pool-1-thread-4 wrote message "Didn't get enough of Operating Systems!" at loop counter 2 
+pool-1-thread-5 wrote message "Enjoying the Course Orientation so far!" at loop counter 2 
+pool-1-thread-6 wrote message "Enjoying the Course Orientation so far!" at loop counter 2 
+pool-1-thread-7 wrote message "Enjoying the Course Orientation so far!" at loop counter 2 
+pool-1-thread-8 wrote message "Didn't get enough of Operating Systems!" at loop counter 2 
+pool-1-thread-9 wrote message "Java threads are fun to write" at loop counter 2 
+pool-1-thread-12 wrote message "Modern Programming is going to be fun!" at loop counter 2 
+pool-1-thread-10 wrote message "Enjoying the Course Orientation so far!" at loop counter 2 
+pool-1-thread-11 wrote message "Didn't get enough of Operating Systems!" at loop counter 2 
+pool-1-thread-3 wrote message "Enjoying the Course Orientation so far!" at loop counter 2 
+pool-1-thread-1 wrote message "Java threads are fun to write" at loop counter 2 
+pool-1-thread-3 wrote message "Modern Programming is going to be fun!" at loop counter 3 
+pool-1-thread-11 wrote message "Java threads are fun to write" at loop counter 3 
+pool-1-thread-10 wrote message "Didn't get enough of Operating Systems!" at loop counter 3 
+pool-1-thread-12 wrote message "Didn't get enough of Operating Systems!" at loop counter 3 
+pool-1-thread-9 wrote message "Enjoying the Course Orientation so far!" at loop counter 3 
+pool-1-thread-8 wrote message "Enjoying the Course Orientation so far!" at loop counter 3 
+pool-1-thread-7 wrote message "Didn't get enough of Operating Systems!" at loop counter 3 
+pool-1-thread-6 wrote message "Didn't get enough of Operating Systems!" at loop counter 3 
+pool-1-thread-5 wrote message "Enjoying the Course Orientation so far!" at loop counter 3 
+pool-1-thread-4 wrote message "Didn't get enough of Operating Systems!" at loop counter 3 
+pool-1-thread-2 wrote message "Enjoying the Course Orientation so far!" at loop counter 2 
+pool-1-thread-1 wrote message "Java threads are fun to write" at loop counter 3 
+pool-1-thread-2 wrote message "Modern Programming is going to be fun!" at loop counter 3 
